@@ -40,7 +40,7 @@ def bigquery_task():
 def wf() -> FlyteFile:
     bigquery_task()
     return normalize_columns(
-        csv_url="https://people.sc.fsu.edu/~jburkardt/data/csv/biostats.csv",
+        csv_url="https://raw.githubusercontent.com/flyteorg/flytesnacks/refs/heads/master/examples/data_types_and_io/test_data/biostats.csv",
         column_names=["Name", "Sex", "Age", "Heights (in)", "Weight (lbs)"],
         columns_to_normalize=["Age"],
         output_location="",

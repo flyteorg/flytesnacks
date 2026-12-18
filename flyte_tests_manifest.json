@@ -41,7 +41,7 @@
       [
         "data_types_and_io.file.normalize_csv_file",
         {
-          "csv_url": "https://people.sc.fsu.edu/~jburkardt/data/csv/biostats.csv",
+          "csv_url": "https://raw.githubusercontent.com/flyteorg/flytesnacks/refs/heads/master/examples/data_types_and_io/test_data/biostats.csv",
           "column_names": [
             "Name",
             "Sex",
@@ -56,8 +56,8 @@
         "data_types_and_io.folder.download_and_normalize_csv_files",
         {
           "csv_urls": [
-            "https://people.sc.fsu.edu/~jburkardt/data/csv/biostats.csv",
-            "https://people.sc.fsu.edu/~jburkardt/data/csv/faithful.csv"
+            "https://raw.githubusercontent.com/flyteorg/flytesnacks/refs/heads/master/examples/data_types_and_io/test_data/biostats.csv",
+            "https://raw.githubusercontent.com/flyteorg/flytesnacks/refs/heads/master/examples/data_types_and_io/test_data/faithful.csv"
           ],
           "columns_metadata": [
             ["Name", "Sex", "Age", "Heights (in)", "Weight (lbs)"],
